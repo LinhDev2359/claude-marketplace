@@ -1,0 +1,13 @@
+{
+  "name": "yalynk-marketplace",
+  "owner": {
+    "name": "YaLynk"
+  },
+  "plugins": [
+    {
+      "name": "dev-lifecycle-pro",
+      "source": "./dev-lifecycle-pro",
+      "description": "Full dev lifecycle: Analysis & Design → Coding → DevOps — 11-skill pipeline"
+    }
+  ]
+}
